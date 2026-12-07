@@ -40,7 +40,7 @@ Para depurar, añade `?debug` a la URL: expone `window.__board` con la posición
 
 La app es una PWA: hay que servirla **una vez** por HTTPS para instalarla. Después funciona sin conexión.
 
-1. Ejecuta `npm run build` y sube el contenido de `dist/` a cualquier hosting estático con HTTPS (GitHub Pages, Netlify, Cloudflare Pages…). Las rutas son relativas, así que también funciona en una subcarpeta.
+1. Cada push a `main` pasa los tests y publica la app en GitHub Pages automáticamente (`.github/workflows/deploy.yml`): **https://franjosegr.github.io/t-rex-puzzle/**. Alternativa: `npm run build` y subir `dist/` a cualquier hosting estático con HTTPS (las rutas son relativas).
 2. **Android (Chrome):** abre la URL, menú ⋮ → «Instalar aplicación» o «Añadir a pantalla de inicio».
 3. **iPhone / iPad (Safari):** abre la URL, botón Compartir → «Añadir a pantalla de inicio».
 4. Abre la app desde su icono una vez con conexión. A partir de ahí funciona también en modo avión.
