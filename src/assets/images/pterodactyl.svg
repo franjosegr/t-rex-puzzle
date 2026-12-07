@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ec8ff"/><stop offset="1" stop-color="#d8f1ff"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#sky)"/>
+  <circle cx="180" cy="160" r="90" fill="#ffd93b" stroke="#3b2a1a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M0,640 C 200,620 400,660 600,640 C 800,620 1000,660 1200,640 V900 H0Z" fill="#2f8fd8" stroke="#3b2a1a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M60,700 q 40,-15 80,0 M300,730 q 40,-15 80,0 M700,700 q 40,-15 80,0 M950,740 q 40,-15 80,0" stroke="#fff" stroke-width="6" fill="none"/>
+  <path d="M820,900 L 860,560 C 900,500 1000,480 1080,520 L 1200,560 V900Z" fill="#c08a5a" stroke="#3b2a1a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M900,600 l 60,20 M950,700 l 80,10" stroke="#3b2a1a" stroke-width="5"/>
+  <g stroke="#3b2a1a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M590,380 C 480,280 330,250 200,300 C 330,330 420,380 470,440Z" fill="#ff8f5a"/>
+    <path d="M630,380 C 740,260 900,220 1040,260 C 910,300 820,360 760,440Z" fill="#ff8f5a"/>
+    <path d="M500,430 C 540,370 680,360 760,420 C 790,450 760,490 700,495 C 620,500 520,490 500,430Z" fill="#ffb36b"/>
+    <path d="M740,410 C 770,360 840,350 880,380 C 900,395 890,420 860,425 L 760,440Z" fill="#ffb36b"/>
+    <path d="M860,400 L 980,410 L 860,425Z" fill="#ffe28a"/>
+    <path d="M790,370 L 760,300 L 830,365Z" fill="#ff8f5a"/>
+    <circle cx="830" cy="390" r="12" fill="#fff"/>
+    <circle cx="833" cy="391" r="5" fill="#3b2a1a" stroke="none"/>
+    <path d="M560,490 l -10,40 M640,495 l 0,40" fill="none" stroke-width="10"/>
+  </g>
+  <g transform="translate(250,450) scale(.45)" stroke="#3b2a1a" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M590,380 C 480,280 330,250 200,300 C 330,330 420,380 470,440Z" fill="#9b7be0"/>
+    <path d="M630,380 C 740,260 900,220 1040,260 C 910,300 820,360 760,440Z" fill="#9b7be0"/>
+    <path d="M500,430 C 540,370 680,360 760,420 C 790,450 760,490 700,495 C 620,500 520,490 500,430Z" fill="#c2abf5"/>
+    <path d="M740,410 C 770,360 840,350 880,380 C 900,395 890,420 860,425 L 760,440Z" fill="#c2abf5"/>
+    <path d="M860,400 L 980,410 L 860,425Z" fill="#ffe28a"/>
+    <circle cx="830" cy="390" r="14" fill="#fff"/>
+  </g>
+  <g fill="#fff" stroke="#3b2a1a" stroke-width="6"><path d="M620,140 a40,40 0 0 1 70,-20 a50,50 0 0 1 90,20 a35,35 0 0 1 5,55 h-160 a35,35 0 0 1 -5,-55z"/><path d="M960,110 a30,30 0 0 1 55,-15 a40,40 0 0 1 70,15 a28,28 0 0 1 4,45 h-125 a28,28 0 0 1 -4,-45z"/></g>
+</svg>
