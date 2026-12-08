@@ -13,7 +13,7 @@ Juego de puzzles táctil para **T-Reneitor**. Convierte dibujos de dinosaurios o
 
 ## Desarrollo
 
-Requisitos: Node.js 20 o superior.
+Requisitos: Node.js 20 o superior (24 o superior para `npm run build:android`, que usa Capacitor 9).
 
 ```bash
 npm install        # instalar dependencias
