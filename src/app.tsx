@@ -7,7 +7,9 @@ import { loadSession, saveSession } from './storage/session';
 import { loadSettings, saveSettings } from './storage/settings';
 import { recordEvent } from './storage/stats-repo';
 import { T } from './texts';
+import { decideBack, type BackAction } from './ui/back';
 import type { DecodedImage } from './ui/image-utils';
+import { bindSystemBack } from './ui/system-back';
 import { setSoundEnabled, unlockAudio } from './ui/sound';
 import { Achievements } from './ui/screens/Achievements';
 import { Home } from './ui/screens/Home';
@@ -49,15 +51,19 @@ export function App() {
     window.addEventListener('pointerdown', unlock, { once: true });
 
     // El botón "atrás" del sistema navega dentro de la app (y en el juego pide confirmación).
-    history.pushState({ trap: true }, '');
-    const onPop = () => {
-      history.pushState({ trap: true }, '');
-      if (backHandler.current) backHandler.current();
-      else if (stackRef.current.length > 1) setStack((s) => s.slice(0, -1));
-    };
-    window.addEventListener('popstate', onPop);
-    return () => window.removeEventListener('popstate', onPop);
+    return bindSystemBack(handleBack);
   }, []);
+
+  /** Atrás del navegador o del sistema. Devuelve 'root' si ya estábamos en Inicio. */
+  function handleBack(): BackAction {
+    const action = decideBack({
+      hasScreenHandler: !!backHandler.current,
+      stackDepth: stackRef.current.length,
+    });
+    if (action === 'screen') backHandler.current?.();
+    else if (action === 'pop') setStack((s) => (s.length > 1 ? s.slice(0, -1) : s));
+    return action;
+  }
 
   if (!settings) return <main class="screen center">{T.loading}</main>;
 

@@ -8,3 +8,9 @@ Thumbs.db
 .claude/settings.local.json
 dev-dist/
 *.tsbuildinfo
+
+# Claves de firma de Android: NUNCA en el repo (copia de seguridad aparte)
+*.p12
+*.jks
+*.keystore
+.clave-android/
