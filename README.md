@@ -67,7 +67,7 @@ Descarga la APK nueva e instálala igual, **sin desinstalar la anterior**: se in
 
 1. Sube `version` en `package.json` (por ejemplo `1.1.0` → `1.2.0`). El `versionCode` de Android se calcula solo a partir de ella y siempre tiene que crecer.
 2. Haz commit en `main` y crea la etiqueta igual a la versión: `git tag v1.2.0 && git push origin v1.2.0`.
-3. El workflow `.github/workflows/android.yml` pasa los tests, compila y **firma** la APK y crea la Release con `t-rex-puzzle.apk`. En cada pull request compila la APK y la deja como artefacto para probarla antes de publicar.
+3. El workflow `.github/workflows/android.yml` pasa los tests, compila y **firma** la APK y crea la Release con `t-rex-puzzle.apk`. En cada push a una rama distinta de `main` (o pull request) compila la APK y la deja como artefacto para probarla antes de publicar.
 
 **Clave de firma:** todas las versiones deben firmarse con la **misma clave** o Android no dejará instalarlas encima. Vive en los secretos del repositorio (`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`) y **debe haber una copia de seguridad fuera de GitHub**. Si se pierde, no se pueden publicar actualizaciones: habría que desinstalar la app y se perderían los datos. Nunca se sube al repositorio (`*.p12` y `.clave-android/` están en `.gitignore`).
 

@@ -1,10 +1,12 @@
 name: App Android (APK)
 
 # - Etiqueta vX.Y.Z (igual que "version" en package.json) → compila, firma y publica la Release con la APK.
-# - Ejecución manual o pull request → compila y firma la APK y la deja como artefacto, sin publicar nada.
+# - Push a una rama que no sea main, pull request o ejecución manual → compila y firma la APK
+#   y la deja como artefacto, sin publicar nada.
 on:
   push:
     tags: ['v*']
+    branches-ignore: [main]
   pull_request:
   workflow_dispatch:
 
