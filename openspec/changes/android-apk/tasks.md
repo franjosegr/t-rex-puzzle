@@ -24,7 +24,7 @@
 
 ## 5. Publicación y prueba real
 
-- [ ] 5.1 Subir la versión a `1.1.0`, etiquetar `v1.1.0` y verificar que la Release se crea con la APK y que la URL fija la descarga
+- [x] 5.1 Subir la versión a `1.1.0`, etiquetar `v1.1.0` y verificar que la Release se crea con la APK y que la URL fija la descarga
 - [ ] 5.2 Instalar la APK en la tablet y en un móvil Android y recorrer los escenarios de la spec `android-app` en modo avión desde el primer arranque (cámara, galería, botón atrás, giro, partida completa); anotar las incidencias y corregirlas
 - [ ] 5.3 Publicar `v1.1.1` con cualquier cambio menor e instalarla encima; verificar que se conservan fotos, estadísticas y ajustes
 
